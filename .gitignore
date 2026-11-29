@@ -1,0 +1,8 @@
+# Source documents stay local; the site is built from library.json
+*.pdf
+ROT Optima/
+
+# Local tooling
+.claude/
+.DS_Store
+Thumbs.db
