@@ -117,7 +117,7 @@ function home(){
   var h='<section class="hero"><img class="hero-bg" src="i/'+HERO_ART+'.jpg" alt="" fetchpriority="high"><div class="hero-in">';
   h+='<p class="eyebrow">The Tellus Arcane setting</p><h1>Ruins of Time</h1>';
   h+='<p class="tag">A world of sky-ships and dragon shards, warring spirits of Virtue and Lords of Sin, and a castle waiting at the end of time. Every page is cross-linked: follow the highlighted words wherever they lead.</p>';
-  h+='<div class="cta">'+(BY['tellus-arcane']?'<a class="primary" href="#tellus-arcane" data-go="tellus-arcane">Begin with Tellus Arcane</a>':'')+'<a href="#all-topics" data-go="all-topics">Browse all topics</a><a href="#" data-random="1">Random topic</a></div>';
+  h+='<div class="cta">'+(BY['tellus-arcane']?'<a class="primary" href="#tellus-arcane" data-go="tellus-arcane">Begin with Tellus Arcane</a>':'')+'<a href="#all-topics" data-go="all-topics">Browse all topics</a><a href="play/">Run a campaign</a></div>';
   h+='<ul class="stats"><li><b>'+E.length+'</b><span>Topics</span></li><li><b>'+CATS.length+'</b><span>Sections</span></li><li><b>'+imgCount()+'</b><span>Illustrations</span></li></ul>';
   h+='</div></section>';
   var r=recent();

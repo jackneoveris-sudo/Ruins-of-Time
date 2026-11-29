@@ -158,6 +158,10 @@ figure.lead{float:right;width:min(44%,300px);margin:6px 0 14px 22px}
 }
 @media (prefers-reduced-motion:reduce){.rail{transition:none}}
 
+/* ---------- link to the campaign portal ---------- */
+.playlink{flex:none;font-family:var(--ui);font-size:14px;font-weight:600;text-decoration:none;color:#1a1406;background:#e3b858;border-radius:8px;padding:7px 14px}
+.playlink:hover{background:#f0c96c}
+
 /* ---------- theme toggle ---------- */
 .theme{flex:none;display:grid;place-items:center;width:36px;height:34px;border:1px solid var(--rail-line);background:transparent;border-radius:8px;color:var(--rail-ink);cursor:pointer}
 .theme:hover{background:rgba(255,255,255,.08)}
@@ -233,7 +237,7 @@ body.is-home main{padding:0}
 
 @media (max-width:600px){
   .bar{flex-wrap:wrap}
-  .bar .theme{margin-left:auto}
+  .bar .playlink{margin-left:auto}
   .search{order:5;flex:1 1 100%;max-width:none;margin-left:0}
   .hero{min-height:72vh;padding:48px 16px 32px}
   .home-sec{padding:40px 16px 0}
