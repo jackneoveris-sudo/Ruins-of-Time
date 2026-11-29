@@ -245,3 +245,12 @@ body.is-home main{padding:0}
   .stats b{font-size:24px}
 }
 @media (prefers-reduced-motion:reduce){.cat2,.cat2 img,body.is-home .rail{transition:none}.cat2:hover{transform:none}.cat2:hover img{transform:none}}
+
+/* ---------- AI archive download (landing page) ---------- */
+.aibox{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px 32px;border:1px solid var(--line);border-radius:10px;padding:26px 28px;background:var(--surface)}
+.aibox>div{flex:1 1 24rem;min-width:0}
+.aibox h2{font-family:var(--display);font-weight:400;font-size:clamp(24px,3.4vw,30px);margin:0 0 8px;padding:0;border:0}
+.aibox p{margin:0;font-size:16px;line-height:1.55}
+.aibox .fine{margin-top:8px;font-family:var(--ui);font-size:13px;color:var(--muted)}
+.aibox .dl{flex:none;font-family:var(--ui);font-size:15px;font-weight:600;text-decoration:none;border-radius:999px;padding:11px 20px;background:#e3b858;color:#1a1406}
+.aibox .dl:hover{background:#f0c96c}

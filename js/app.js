@@ -130,6 +130,7 @@ function home(){
     var art=CAT_ART[c.id];
     return '<a class="cat2" href="#cat-'+c.id+'" data-go="cat-'+c.id+'"><div class="art">'+(art?'<img src="i/'+art+'.jpg" alt="" loading="lazy">':'')+'</div><div class="txt"><b>'+esc(c.name)+'</b><span>'+esc(c.desc)+'</span><i>'+c.items.length+' topics</i></div></a>';
   }).join('')+'</div></section>';
+  h+='<section class="home-sec"><div class="aibox"><div><h2>Take the setting to an AI assistant</h2><p>The whole setting as one plain-text file: every topic from the fifteen setting books, laid out for an AI to read. Upload it to Claude, ChatGPT, Gemini or another assistant, then ask questions, build characters or plan sessions.</p><p class="fine">Markdown, about 1.2 MB. It opens with a guide that tells the AI how to use it. It is long, so use an assistant that accepts large files.</p></div><a class="dl" href="ruins-of-time-archive.md" download>Download the archive</a></div></section>';
   h+='<footer class="foot"><span>Ruins of Time · a Tellus Arcane library</span><span><a href="https://github.com/jackneoveris-sudo/Ruins-of-Time">Source on GitHub</a></span></footer>';
   document.title='Ruins of Time Library';setMain(h,true,true);
 }

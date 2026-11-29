@@ -12,6 +12,7 @@ where GMs run games for players on a shared hex map. Live at <https://ruinsoftim
   - `js/hexmap.js` — the board (drawing, pan/zoom, dragging, measuring)
   - `js/api.js` — data access: Supabase for real games, in-browser for the demo
   - `js/config.js` — the Supabase project URL and public key
+- `ruins-of-time-archive.md` — the whole setting as one file for AI assistants, built from `library.json` by `python tools/build_archive.py` (rerun it after editing the library)
 - `supabase/schema.sql` — database tables, security rules, and image storage for the portal
 - `supabase/SETUP.md` — how to create and connect the Supabase project
 
